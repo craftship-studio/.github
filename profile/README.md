@@ -8,4 +8,8 @@
   <strong>High-Precision 3D Printing & Embedded NFC Digital Technology</strong>
 </p>
 
+<p align="center">
+  https://craftshipstudio.ca/
+</p>
+
 </div>
