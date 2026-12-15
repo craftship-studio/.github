@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Craftship Website
+# Craftship Studio
 
 <p align="center">
   <strong>High-Precision 3D Printing & Embedded NFC Digital Technology</strong>
