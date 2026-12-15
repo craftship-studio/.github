@@ -8,8 +8,4 @@
   <strong>High-Precision 3D Printing & Embedded NFC Digital Technology</strong>
 </p>
 
-<p align="center">
-  Static website and brand assets powering the official web presence for Craftship (<a href="https://craftshipstudio.ca">craftshipstudio.ca</a>).
-</p>
-
 </div>
